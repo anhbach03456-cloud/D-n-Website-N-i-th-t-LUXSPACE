@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý đơn hàng - LuxSpace</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- <style>
+        /* Bổ sung một số class cho trạng thái đơn hàng */
+        .status-badge { padding: 5px 10px; border-radius: 5px; font-size: 0.8rem; font-weight: bold; }
+        .status-pending { background: #fff3cd; color: #856404; } /* Chờ xử lý */
+        .status-shipping { background: #cce5ff; color: #004085; } /* Đang giao */
+        .status-completed { background: #d4edda; color: #155724; } /* Đã giao */
+        .status-cancelled { background: #f8d7da; color: #721c24; } /* Đã hủy */
+    </style> -->
+</head>
+<body>
+    <div class="admin-container">
+        <aside class="sidebar">
+            <div class="sidebar-logo">LUX<span>ADMIN</span></div>
+            <ul class="menu">
+                <li><a href="admin.html"><i class="fas fa-couch"></i> Sản phẩm</a></li>
+                <li><a href="admin_danhmuc.html"><i class="fas fa-list"></i> Danh mục</a></li>
+                <li><a href="admin_taikhoan.html"><i class="fas fa-users"></i> Tài khoản</a></li>
+                <li class="active"><a href="admin_donhang.html"><i class="fas fa-shopping-cart"></i> Đơn hàng</a></li>
+                <li><a href="admin_thongke.html"><i class="fas fa-chart-line"></i> Thống kê</a></li>
+                <li><hr></li>
+                <li><a href="index.html" style="color: #aaa;"><i class="fas fa-home"></i> Xem Website</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <h2 id="tab-title">Quản lý đơn hàng</h2>
+                <div class="admin-info">
+                    <span>Chào, Admin</span>
+                    <img src="https://i.pravatar.cc/40?img=12" alt="Admin">
+                </div>
+            </header>
+
+            <div class="content-body">
+                <div class="action-bar">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Tìm mã đơn, tên khách...">
+                    </div>
+                    <div class="filter-group">
+                        <select>
+                            <option value="">Tất cả trạng thái</option>
+                            <option value="pending">Chờ xử lý</option>
+                            <option value="shipping">Đang giao</option>
+                            <option value="completed">Đã giao</option>
+                        </select>
+                    </div>
+                </div>
+
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Mã đơn</th>
+                            <th>Khách hàng</th>
+                            <th>Ngày đặt</th>
+                            <th>Tổng tiền</th>
+                            <th>Trạng thái</th>
+                            <th>Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>#DH001</b></td>
+                            <td>Trần Văn B</td>
+                            <td>20/01/2026</td>
+                            <td>15.200.000đ</td>
+                            <td><span class="status-badge status-pending">Chờ xử lý</span></td>
+                            <td>
+                                <button class="btn-edit" title="Xem chi tiết"><i class="fas fa-eye"></i></button>
+                                <button class="btn-delete" title="Hủy đơn"><i class="fas fa-times-circle"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>#DH002</b></td>
+                            <td>Lê Thị C</td>
+                            <td>19/01/2026</td>
+                            <td>8.500.000đ</td>
+                            <td><span class="status-badge status-shipping">Đang giao</span></td>
+                            <td>
+                                <button class="btn-edit"><i class="fas fa-eye"></i></button>
+                                <button class="btn-delete"><i class="fas fa-times-circle"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>#DH003</b></td>
+                            <td>Phạm Minh M</td>
+                            <td>18/01/2026</td>
+                            <td>22.000.000đ</td>
+                            <td><span class="status-badge status-completed">Đã giao</span></td>
+                            <td>
+                                <button class="btn-edit"><i class="fas fa-eye"></i></button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

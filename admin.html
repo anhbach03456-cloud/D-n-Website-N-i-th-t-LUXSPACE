@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - LuxSpace</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    
+
+    <div class="admin-container">
+        <aside class="sidebar">
+    <div class="sidebar-logo">LUX<span>ADMIN</span></div>
+    <ul class="menu">
+        <li class="active"><a href="admin.html"><i class="fas fa-couch"></i> Sản phẩm</a></li>
+        <li><a href="admin_danhmuc.html"><i class="fas fa-list"></i> Danh mục</a></li>
+        <li><a href="admin_taikhoan.html"><i class="fas fa-users"></i> Tài khoản</a></li>
+        <li><a href="admin_donhang.html"><i class="fas fa-shopping-cart"></i> Đơn hàng</a></li>
+                <li class="active"><a href="admin_thongke.html"><i class="fas fa-chart-line"></i> Thống kê</a></li>
+        <li><hr></li>
+        <li><a href="index.html" style="color: #aaa; text-decoration: none;"><i class="fas fa-home"></i> Xem Website</a></li>
+    </ul>
+</aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <h2 id="tab-title">Quản lý sản phẩm</h2>
+                <div class="admin-info">
+                    <span>Chào, Admin</span>
+                    <img src="https://i.pravatar.cc/40?img=12" alt="Admin">
+                </div>
+            </header>
+
+            <div class="content-body">
+                
+                <div id="admin-products" class="tab-pane active">
+                    <div class="action-bar">
+                        <input type="text" placeholder="Tìm sản phẩm...">
+                        <button class="btn-add" onclick="openModal()"><i class="fas fa-plus"></i> Thêm sản phẩm</button>
+                    </div>
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Ảnh</th>
+                                <th>Tên sản phẩm</th>
+                                <th>Danh mục</th>
+                                <th>Giá</th>
+                                <th>Kho</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=50" alt=""></td>
+                                <td>Sofa Nhung Xanh</td>
+                                <td>Sofa</td>
+                                <td>12.500.000đ</td>
+                                <td>15</td>
+                                <td>
+                                    <button class="btn-edit"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="admin-categories" class="tab-pane">
+                    <div class="action-bar">
+                        <input type="text" placeholder="Tìm danh mục...">
+                        <button class="btn-add"><i class="fas fa-plus"></i> Thêm danh mục</button>
+                    </div>
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Tên danh mục</th>
+                                <th>Số lượng SP</th>
+                                <th>Mô tả</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#CAT01</td>
+                                <td>Sofa Phòng Khách</td>
+                                <td>24</td>
+                                <td>Các loại sofa cao cấp...</td>
+                                <td>
+                                    <button class="btn-edit"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="admin-accounts" class="tab-pane">
+                    <div class="action-bar">
+                        <input type="text" placeholder="Tìm người dùng...">
+                    </div>
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Avatar</th>
+                                <th>Họ tên</th>
+                                <th>Email</th>
+                                <th>Vai trò</th>
+                                <th>Trạng thái</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><img src="https://i.pravatar.cc/40?img=3" alt="" style="border-radius: 50%;"></td>
+                                <td>Nguyễn Văn A</td>
+                                <td>vana@gmail.com</td>
+                                <td><span class="badge user">Khách hàng</span></td>
+                                <td><span class="status-active">Hoạt động</span></td>
+                                <td>
+                                    <button class="btn-delete"><i class="fas fa-ban"></i> Khóa</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <div id="modal-product" class="modal">
+        <div class="modal-content">
+            <h3>Thêm sản phẩm mới</h3>
+            <input type="text" placeholder="Tên sản phẩm">
+            <select>
+                <option value="">Chọn danh mục</option>
+                <option value="sofa">Sofa</option>
+                <option value="ban">Bàn</option>
+            </select>
+            <input type="number" placeholder="Giá tiền">
+            <div class="modal-btns">
+                <button onclick="closeModal()" class="btn-secondary">Hủy</button>
+                <button class="btn-add">Lưu</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

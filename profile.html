@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài khoản của tôi - LuxSpace</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">LUX<span>SPACE</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="cart.html">Giỏ hàng</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container profile-page">
+        <div class="profile-wrapper">
+            
+            <aside class="profile-sidebar">
+                <div class="user-avatar">
+                    <img src="https://i.pravatar.cc/150?img=32" alt="Avatar">
+                    <p>Xin chào, <strong>Nguyễn Văn A</strong></p>
+                </div>
+                <ul class="profile-menu">
+                    <li class="active" onclick="showTab('info')"><i class="fas fa-user"></i> Thông tin tài khoản</li>
+                    <li onclick="showTab('orders')"><i class="fas fa-shopping-bag"></i> Đơn hàng của tôi</li>
+                    <li onclick="showTab('password')"><i class="fas fa-key"></i> Đổi mật khẩu</li>
+                    <li><a href="auth.html" style="color: #ff4d4d; text-decoration: none;"><i class="fas fa-sign-out-alt"></i> Đăng xuất</a></li>
+                </ul>
+            </aside>
+
+            <main class="profile-content">
+                
+                <div id="tab-info" class="tab-content active">
+                    <h3>Thông tin tài khoản</h3>
+                    <form class="profile-form">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Họ và Tên</label>
+                                <input type="text" value="Nguyễn Văn A">
+                            </div>
+                            <div class="input-group">
+                                <label>Số điện thoại</label>
+                                <input type="tel" value="0901234567">
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="email" value="nguyenvana@gmail.com" disabled>
+                            <small>Liên hệ quản trị viên để thay đổi email.</small>
+                        </div>
+                        <div class="input-group">
+                            <label>Địa chỉ nhận hàng mặc định</label>
+                            <textarea rows="3">123 Đường ABC, Quận 1, TP. Hồ Chí Minh</textarea>
+                        </div>
+                        <button type="button" class="btn-save">Lưu thay đổi</button>
+                    </form>
+                </div>
+
+                <div id="tab-orders" class="tab-content">
+                    <h3>Lịch sử đơn hàng</h3>
+                    <table class="order-table">
+                        <thead>
+                            <tr>
+                                <th>Mã đơn</th>
+                                <th>Ngày đặt</th>
+                                <th>Trạng thái</th>
+                                <th>Tổng tiền</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#LX-9921</td>
+                                <td>12/10/2025</td>
+                                <td class="status deliveried">Đã giao hàng</td>
+                                <td>12.500.000đ</td>
+                                <td><a href="#" class="view-detail">Chi tiết</a></td>
+                            </tr>
+                            <tr>
+                                <td>#LX-8840</td>
+                                <td>05/11/2025</td>
+                                <td class="status pending">Đang xử lý</td>
+                                <td>2.200.000đ</td>
+                                <td><a href="#" class="view-detail">Chi tiết</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="tab-password" class="tab-content">
+                    <h3>Đổi mật khẩu</h3>
+                    <form class="profile-form">
+                        <div class="input-group">
+                            <label>Mật khẩu hiện tại</label>
+                            <input type="password" placeholder="********">
+                        </div>
+                        <div class="input-group">
+                            <label>Mật khẩu mới</label>
+                            <input type="password" placeholder="Tối thiểu 6 ký tự">
+                        </div>
+                        <div class="input-group">
+                            <label>Xác nhận mật khẩu mới</label>
+                            <input type="password" placeholder="Nhập lại mật khẩu mới">
+                        </div>
+                        <button type="button" class="btn-save">Cập nhật mật khẩu</button>
+                    </form>
+                </div>
+
+            </main>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-col about">
+            <div class="logo">LUX<span>SPACE</span></div>
+            <p>Nâng tầm không gian sống với những thiết kế nội thất tối giản, sang trọng và hiện đại. Chúng tôi cam kết mang lại chất lượng và đẳng cấp cho ngôi nhà của bạn.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col links">
+            <h3>Liên Kết Nhanh</h3>
+            <ul>
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="products.html">Sản phẩm</a></li>
+                <li><a href="#">Bộ sưu tập</a></li>
+                <li><a href="#">Chính sách bảo hành</a></li>
+                <li><a href="#">Vận chuyển & Giao hàng</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col contact">
+            <h3>Thông Tin Liên Hệ</h3>
+            <ul>
+                <li><i class="fas fa-map-marker-alt"></i> 123 Đường ABC, Quận 1, TP. Hồ Chí Minh</li>
+                <li><i class="fas fa-phone-alt"></i> Hotline: 0123 456 789</li>
+                <li><i class="fas fa-envelope"></i> Email: info@luxspace.com</li>
+                <li><i class="fas fa-clock"></i> Giờ làm việc: 8:00 - 21:00</li>
+            </ul>
+        </div>
+
+        <div class="footer-col newsletter">
+            <h3>Đăng Ký Nhận Tin</h3>
+            <p>Nhận ngay thông tin khuyến mãi và bộ sưu tập mới nhất.</p>
+            <form class="subscribe-form">
+                <input type="email" placeholder="Email của bạn..." required>
+                <button type="submit"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Web bán nội thất - Thiết kế bởi Bạch Công Tuấn Anh. All rights reserved.</p>
+    </div>
+</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

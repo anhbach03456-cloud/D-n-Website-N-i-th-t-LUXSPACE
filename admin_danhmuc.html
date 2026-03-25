@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Danh mục - LuxSpace Admin</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="admin-body">
+
+    <div class="admin-container">
+        <aside class="sidebar">
+    <div class="sidebar-logo">LUX<span>ADMIN</span></div>
+    <ul class="menu">
+        <li><a href="admin.html"><i class="fas fa-couch"></i> Sản phẩm</a></li>
+        <li class="active"><a href="admin_danhmuc.html"><i class="fas fa-list"></i> Danh mục</a></li>
+        <li><a href="admin_taikhoan.html"><i class="fas fa-users"></i> Tài khoản</a></li>
+        <li><a href="admin_donhang.html"><i class="fas fa-shopping-cart"></i> Đơn hàng</a></li>
+                <li class="active"><a href="admin_thongke.html"><i class="fas fa-chart-line"></i> Thống kê</a></li>
+        <li><hr></li>
+        <li><a href="index.html" style="color: #aaa; text-decoration: none;"><i class="fas fa-home"></i> Xem Website</a></li>
+    </ul>
+</aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Quản lý danh mục</h2>
+                <div class="admin-info">
+                    <span>Admin: Nguyễn Văn A</span>
+                    <img src="https://i.pravatar.cc/40?img=12" alt="Admin">
+                </div>
+            </header>
+
+            <div class="content-body">
+                <div class="action-bar">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="categorySearch" placeholder="Tìm tên danh mục...">
+                    </div>
+                    <button class="btn-add" onclick="openCategoryModal()">
+                        <i class="fas fa-plus"></i> Thêm danh mục mới
+                    </button>
+                </div>
+
+                <div class="table-container">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Hình ảnh</th>
+                                <th>Tên danh mục</th>
+                                <th>Đường dẫn (Slug)</th>
+                                <th>Số lượng SP</th>
+                                <th>Trạng thái</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody id="categoryTableBody">
+                            <tr>
+                                <td>#CAT01</td>
+                                <td><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=50" class="cat-img"></td>
+                                <td><strong>Sofa Phòng Khách</strong></td>
+                                <td>/sofa-phong-khach</td>
+                                <td>24</td>
+                                <td><span class="status-badge active">Hiển thị</span></td>
+                                <td>
+                                    <button class="btn-edit" title="Sửa"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-delete" title="Xóa"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#CAT02</td>
+                                <td><img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=50" class="cat-img"></td>
+                                <td><strong>Bàn Làm Việc</strong></td>
+                                <td>/ban-lam-viec</td>
+                                <td>18</td>
+                                <td><span class="status-badge active">Hiển thị</span></td>
+                                <td>
+                                    <button class="btn-edit" title="Sửa"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-delete" title="Xóa"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="categoryModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Thêm danh mục mới</h3>
+                <span class="close-modal" onclick="closeCategoryModal()">&times;</span>
+            </div>
+            <form id="categoryForm" class="modal-form">
+                <div class="form-group">
+                    <label>Tên danh mục</label>
+                    <input type="text" id="catName" placeholder="Ví dụ: Ghế Gỗ Cao Cấp" required>
+                </div>
+                <div class="form-group">
+                    <label>Hình ảnh đại diện</label>
+                    <input type="file" id="catImg" accept="image/*">
+                </div>
+                <div class="form-group">
+                    <label>Đường dẫn (Slug)</label>
+                    <input type="text" id="catSlug" placeholder="ghe-go-cao-cap">
+                </div>
+                <div class="form-group">
+                    <label>Trạng thái</label>
+                    <select id="catStatus">
+                        <option value="active">Hiển thị</option>
+                        <option value="hidden">Ẩn</option>
+                    </select>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn-cancel" onclick="closeCategoryModal()">Hủy</button>
+                    <button type="submit" class="btn-save-confirm">Lưu danh mục</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/admin_danhmuc.js"></script>
+</body>
+</html>

@@ -1,0 +1,474 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Sofa Velvet Navy Premium",
+      "categoryId": "CAT01",
+      "categoryName": "Sofa",
+      "price": 12500000,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500",
+      "description": "Sofa nhung cao cấp màu xanh Navy, khung gỗ sồi bền bỉ."
+    },
+    {
+      "id": "2",
+      "name": "Ghế Scandi Wood",
+      "categoryId": "CAT03",
+      "categoryName": "Ghế",
+      "price": 2500000,
+      "stock": 40,
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500",
+      "description": "Ghế gỗ phong cách Scandinavian tối giản."
+    },
+    {
+      "id": "3",
+      "name": "Bàn Ăn Minimalist",
+      "categoryId": "CAT02",
+      "categoryName": "Bàn",
+      "price": 8900000,
+      "stock": 10,
+      "image": "https://images.unsplash.com/photo-1577140917170-285929fb55b7?w=500",
+      "description": "Bàn ăn mặt đá sang trọng cho gia đình 6 người."
+    },
+    {
+      "id": "4",
+      "name": "Đèn Chùm Hiện Đại Lux",
+      "categoryId": "CAT04",
+      "categoryName": "Đèn",
+      "price": 4200000,
+      "stock": 25,
+      "image": "https://images.unsplash.com/photo-1543248939-ff40856f65d4?w=500",
+      "description": "Đèn chùm trang trí phòng khách phong cách Ý."
+    },
+    {
+      "id": "5",
+      "name": "Kệ Sách Gỗ Công Nghiệp",
+      "categoryId": "CAT05",
+      "categoryName": "Kệ sách",
+      "price": 3150000,
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=500",
+      "description": "Kệ sách nhiều ngăn, thiết kế thông minh tiết kiệm diện tích."
+    },
+    {
+      "id": "6",
+      "name": "Sofa Da Bò Ý",
+      "categoryId": "CAT01",
+      "categoryName": "Sofa",
+      "price": 28000000,
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=500",
+      "description": "Sofa da thật 100% nhập khẩu, bảo hành 10 năm."
+    },
+    {
+      "id": "7",
+      "name": "Bàn Làm Việc Đơn Giản",
+      "categoryId": "CAT02",
+      "categoryName": "Bàn",
+      "price": 1850000,
+      "stock": 30,
+      "image": "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=500",
+      "description": "Bàn làm việc khung sắt mặt gỗ, phù hợp căn hộ nhỏ."
+    },
+    {
+      "id": "8",
+      "name": "Ghế Eames Chân Gỗ",
+      "categoryId": "CAT03",
+      "categoryName": "Ghế",
+      "price": 750000,
+      "stock": 100,
+      "image": "https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=500",
+      "description": "Ghế Eames huyền thoại, nhiều màu sắc lựa chọn."
+    },
+    {
+      "id": "9",
+      "name": "Sofa Góc Hiện Đại Luxury",
+      "categoryId": "CAT01",
+      "categoryName": "Sofa",
+      "price": 18500000,
+      "stock": 15,
+      "image": "https://nhaxinh.com/wp-content/uploads/2025/09/sofa-home-pages.jpg",
+      "description": "Sofa thiết kế hiện đại, phù hợp cho không gian phòng khách rộng."
+    },
+    {
+      "id": "10",
+      "name": "Giường Ngủ King Size Velvet",
+      "categoryId": "CAT06",
+      "categoryName": "Giường",
+      "price": 15200000,
+      "stock": 10,
+      "image": "https://nhaxinh.com/wp-content/uploads/2025/09/Giuong.jpg",
+      "description": "Giường bọc nhung cao cấp, mang lại giấc ngủ êm ái."
+    },
+    {
+      "id": "11",
+      "name": "Bộ Bàn Ăn 6 Ghế Gỗ Sồi",
+      "categoryId": "CAT02",
+      "categoryName": "Bàn",
+      "price": 12800000,
+      "stock": 8,
+      "image": "https://nhaxinh.com/wp-content/uploads/2025/09/Ban-an.jpg",
+      "description": "Bộ bàn ăn gỗ tự nhiên bền bỉ và sang trọng."
+    },
+    {
+      "id": "12",
+      "name": "Sofa Băng Decor Phòng Khách",
+      "categoryId": "CAT01",
+      "categoryName": "Sofa",
+      "price": 9500000,
+      "stock": 20,
+      "image": "https://nhaxinh.com/wp-content/uploads/2025/09/banner-sofa.jpg",
+      "description": "Sofa băng dài phong cách trẻ trung."
+    },
+    {
+      "id": "13",
+      "name": "Sofa Da Ý Nhập Khẩu",
+      "categoryId": "CAT01",
+      "categoryName": "Sofa",
+      "price": 32000000,
+      "stock": 5,
+      "image": "https://nhaxinh.com/wp-content/uploads/2025/09/banner-4.jpg",
+      "description": "Sofa da thật 100% nhập khẩu trực tiếp từ Ý."
+    },
+    {
+      "id": "14",
+      "name": "Bàn Trà Mặt Đá Cẩm Thạch",
+      "categoryId": "CAT02",
+      "categoryName": "Bàn",
+      "price": 5500000,
+      "stock": 12,
+      "image": "https://nhaxinh.com/wp-content/uploads/2025/09/banner-1.jpg",
+      "description": "Bàn trà tinh tế với mặt đá tự nhiên."
+    },
+    {
+      "id": "15",
+      "name": "Tủ Trang Trí Sideboard",
+      "categoryId": "CAT05",
+      "categoryName": "Kệ tủ",
+      "price": 7200000,
+      "stock": 10,
+      "image": "https://nhaxinh.com/wp-content/uploads/2025/09/banner-2.jpg",
+      "description": "Tủ đựng đồ kết hợp trang trí cho phòng ăn hoặc phòng khách."
+    },
+    {
+      "id": "16",
+      "name": "Decor Giáng Sinh Ấm Cúng",
+      "categoryId": "CAT07",
+      "categoryName": "Trang trí",
+      "price": 1500000,
+      "stock": 50,
+      "image": "https://nhaxinh.com/wp-content/uploads/2025/12/don-giang-sinh-cung-nha-xinh-1400x788.webp",
+      "description": "Bộ phụ kiện trang trí nhà cửa mùa Noel."
+    },
+    {
+      "id": "17",
+      "name": "BST Thu Đông Blanc",
+      "categoryId": "CAT08",
+      "categoryName": "Combo",
+      "price": 45000000,
+      "stock": 3,
+      "image": "https://nhaxinh.com/wp-content/uploads/2025/12/blanc-bo-suu-tap-thu-dong-1400x788.jpg",
+      "description": "Trọn bộ nội thất cao cấp phong cách Blanc."
+    },
+    {
+      "id": "18",
+      "name": "Sofa Modular Linh Hoạt",
+      "categoryId": "CAT01",
+      "categoryName": "Sofa",
+      "price": 22000000,
+      "stock": 7,
+      "image": "https://nhaxinh.com/wp-content/uploads/2025/09/banner.jpg",
+      "description": "Sofa thiết kế dạng modul dễ dàng thay đổi kiểu dáng."
+    },
+    {
+      "id": "19",
+      "name": "Ghế Thư Giãn Đọc Sách",
+      "categoryId": "CAT03",
+      "categoryName": "Ghế",
+      "price": 3800000,
+      "stock": 15,
+      "image": "https://nhaxinh.com/wp-content/uploads/2025/09/banner-3.jpg",
+      "description": "Ghế bành êm ái cho những giờ nghỉ ngơi."
+    },
+    {
+      "id": "20",
+      "name": "Không Gian Sống Scandi",
+      "categoryId": "CAT07",
+      "categoryName": "Trang trí",
+      "price": 1200000,
+      "stock": 20,
+      "image": "https://nhaxinh.com/wp-content/uploads/2025/09/DSC04874-copy-scaled.jpg",
+      "description": "Bộ sản phẩm decor phong cách tối giản."
+    },
+    {
+      "id": "21",
+      "name": "Bàn Làm Việc Chân Chữ X",
+      "categoryId": "CAT02",
+      "categoryName": "Bàn",
+      "price": 2250000,
+      "stock": 18,
+      "image": "https://images.unsplash.com/photo-1518455027359-f3f816b1a22a?w=500",
+      "description": "Bàn làm việc hiện đại, mặt gỗ MDF chống ẩm."
+    },
+    {
+      "id": "22",
+      "name": "Ghế Xoay Văn Phòng Ergonomic",
+      "categoryId": "CAT03",
+      "categoryName": "Ghế",
+      "price": 4500000,
+      "stock": 25,
+      "image": "https://images.unsplash.com/photo-1505797149-43b0069ec26b?w=500",
+      "description": "Ghế công thái học bảo vệ cột sống, lưới thoáng khí."
+    },
+    {
+      "id": "23",
+      "name": "Đèn Bàn Đọc Sách Retro",
+      "categoryId": "CAT04",
+      "categoryName": "Đèn",
+      "price": 850000,
+      "stock": 35,
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed657f9971?w=500",
+      "description": "Đèn bàn phong cách cổ điển, ánh sáng vàng ấm."
+    },
+    {
+      "id": "24",
+      "name": "Tủ Quần Áo 3 Cánh Gỗ Công Nghiệp",
+      "categoryId": "CAT05",
+      "categoryName": "Kệ tủ",
+      "price": 6800000,
+      "stock": 8,
+      "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=500",
+      "description": "Tủ quần áo rộng rãi, thiết kế âm tường sang trọng."
+    },
+    {
+      "id": "25",
+      "name": "Thảm Trải Sàn Lông Ngắn",
+      "categoryId": "CAT07",
+      "categoryName": "Trang trí",
+      "price": 1200000,
+      "stock": 40,
+      "image": "https://images.unsplash.com/photo-1534349762230-e09ca98423e9?w=500",
+      "description": "Thảm Thổ Nhĩ Kỳ họa tiết tối giản, dễ vệ sinh."
+    },
+    {
+      "id": "26",
+      "name": "Bàn Ăn Tròn Gỗ Cao Su",
+      "categoryId": "CAT02",
+      "categoryName": "Bàn",
+      "price": 3200000,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1615064646604-0b50e75940ec?w=500",
+      "description": "Bàn ăn tròn tiết kiệm không gian cho căn hộ nhỏ."
+    },
+    {
+      "id": "27",
+      "name": "Ghế Bar Chân Sắt Cao",
+      "categoryId": "CAT03",
+      "categoryName": "Ghế",
+      "price": 1100000,
+      "stock": 22,
+      "image": "https://images.unsplash.com/photo-1503602642458-232111445657?w=500",
+      "description": "Ghế bar hiện đại cho quầy đảo bếp."
+    },
+    {
+      "id": "28",
+      "name": "Gương Toàn Thân Khung Gỗ",
+      "categoryId": "CAT07",
+      "categoryName": "Trang trí",
+      "price": 1950000,
+      "stock": 10,
+      "image": "https://images.unsplash.com/photo-1618220179428-22790b461013?w=500",
+      "description": "Gương soi toàn thân giúp không gian rộng mở hơn."
+    },
+    {
+      "id": "29",
+      "name": "Kệ Tivi Gỗ Sồi Nga",
+      "categoryId": "CAT05",
+      "categoryName": "Kệ tủ",
+      "price": 4800000,
+      "stock": 7,
+      "image": "https://images.unsplash.com/photo-1593073843550-c7969f623d76?w=500",
+      "description": "Kệ tivi vân gỗ tự nhiên, chân kim loại chắc chắn."
+    },
+    {
+      "id": "30",
+      "name": "Đèn Ngủ Treo Tường Decor",
+      "categoryId": "CAT04",
+      "categoryName": "Đèn",
+      "price": 1450000,
+      "stock": 20,
+      "image": "https://images.unsplash.com/photo-1513506491745-c453a9c687ab?w=500",
+      "description": "Đèn gắn tường tạo điểm nhấn cho phòng ngủ."
+    },
+    {
+      "id": "31",
+      "name": "Sofa Bed Đa Năng",
+      "categoryId": "CAT01",
+      "categoryName": "Sofa",
+      "price": 7500000,
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=500",
+      "description": "Sofa có thể gấp gọn thành giường ngủ tiện lợi."
+    },
+    {
+      "id": "32",
+      "name": "Bàn Console Trang Trí",
+      "categoryId": "CAT02",
+      "categoryName": "Bàn",
+      "price": 2800000,
+      "stock": 9,
+      "image": "https://images.unsplash.com/photo-1565412850130-90180467f374?w=500",
+      "description": "Bàn console đặt hành lang, phong cách Tân cổ điển."
+    },
+    {
+      "id": "33",
+      "name": "Ghế Lười Hạt Xốp Size L",
+      "categoryId": "CAT03",
+      "categoryName": "Ghế",
+      "price": 950000,
+      "stock": 30,
+      "image": "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=500",
+      "description": "Ghế lười thư giãn cho phòng giải trí hoặc ban công."
+    },
+    {
+      "id": "34",
+      "name": "Giường Ngủ Gỗ Công Nghiệp 1m6",
+      "categoryId": "CAT06",
+      "categoryName": "Giường",
+      "price": 8200000,
+      "stock": 14,
+      "image": "https://images.unsplash.com/photo-1505693314120-0d443867821c?w=500",
+      "description": "Giường ngủ thiết kế tối giản, tích hợp ngăn kéo để đồ."
+    },
+    {
+      "id": "35",
+      "name": "Tủ Giày Thông Minh 3 Tầng",
+      "categoryId": "CAT05",
+      "categoryName": "Kệ tủ",
+      "price": 2100000,
+      "stock": 40,
+      "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=500",
+      "description": "Tủ giày lật thông minh, chứa được 30 đôi giày."
+    },
+    {
+      "id": "36",
+      "name": "Bức Tranh Trừu Tượng Canvas",
+      "categoryId": "CAT07",
+      "categoryName": "Trang trí",
+      "price": 550000,
+      "stock": 60,
+      "image": "https://images.unsplash.com/photo-1549490349-8643362247b5?w=500",
+      "description": "Tranh treo tường nghệ thuật hiện đại."
+    },
+    {
+      "id": "37",
+      "name": "Đèn Cây Đứng Phòng Khách",
+      "categoryId": "CAT04",
+      "categoryName": "Đèn",
+      "price": 2300000,
+      "stock": 18,
+      "image": "https://images.unsplash.com/photo-1513506491745-c453a9c687ab?w=500",
+      "description": "Đèn cây cao 1m6, chụp đèn vải cao cấp."
+    },
+    {
+      "id": "38",
+      "name": "Combo Phòng Làm Việc Zen",
+      "categoryId": "CAT08",
+      "categoryName": "Combo",
+      "price": 15000000,
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=500",
+      "description": "Gồm bàn, ghế và kệ sách phong cách tĩnh tại."
+    },
+    {
+      "id": "39",
+      "name": "Sofa Da Công Nghiệp 3 Chỗ",
+      "categoryId": "CAT01",
+      "categoryName": "Sofa",
+      "price": 11500000,
+      "stock": 10,
+      "image": "https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=500",
+      "description": "Sofa da Microfiber chống trầy xước và bám bẩn."
+    },
+    {
+      "id": "40",
+      "name": "Bàn Họp Gỗ Tự Nhiên 2m4",
+      "categoryId": "CAT02",
+      "categoryName": "Bàn",
+      "price": 18000000,
+      "stock": 3,
+      "image": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?w=500",
+      "description": "Bàn họp cỡ lớn cho văn phòng chuyên nghiệp."
+    },
+    {
+      "id": "41",
+      "name": "Ghế Thư Giãn Bập Bênh",
+      "categoryId": "CAT03",
+      "categoryName": "Ghế",
+      "price": 2700000,
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1562184552-997c461abbe6?w=500",
+      "description": "Ghế bập bênh gỗ sồi cho người già hoặc đọc sách."
+    },
+    {
+      "id": "42",
+      "name": "Giường Tầng Trẻ Em",
+      "categoryId": "CAT06",
+      "categoryName": "Giường",
+      "price": 9500000,
+      "stock": 6,
+      "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=500",
+      "description": "Giường tầng an toàn cho bé, tích hợp cầu thang hộc tủ."
+    },
+    {
+      "id": "43",
+      "name": "Đèn Led Dây Thông Minh",
+      "categoryId": "CAT04",
+      "categoryName": "Đèn",
+      "price": 450000,
+      "stock": 100,
+      "image": "https://images.unsplash.com/photo-1550985616-10810253b84d?w=500",
+      "description": "Dây led RGB điều khiển qua điện thoại, decor phòng ngủ."
+    },
+    {
+      "id": "44",
+      "name": "Đệm Lò Xo Túi Cao Cấp",
+      "categoryId": "CAT06",
+      "categoryName": "Giường",
+      "price": 5500000,
+      "stock": 20,
+      "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=500",
+      "description": "Đệm êm ái, nâng đỡ cột sống hoàn hảo."
+    },
+    {
+      "id": "45",
+      "name": "Bình Hoa Thủy Tinh Khói",
+      "categoryId": "CAT07",
+      "categoryName": "Trang trí",
+      "price": 350000,
+      "stock": 80,
+      "image": "https://images.unsplash.com/photo-1581783898377-1c85bf937427?w=500",
+      "description": "Phụ kiện decor bàn ăn hoặc kệ tivi tinh tế."
+    }
+  ],
+  "categories": [
+    { "id": "CAT01", "name": "Sofa", "slug": "sofa", "image": "...", "status": "active" },
+    { "id": "CAT02", "name": "Bàn", "slug": "ban", "image": "...", "status": "active" },
+    { "id": "CAT03", "name": "Ghế", "slug": "ghe", "image": "...", "status": "active" },
+    { "id": "CAT04", "name": "Đèn", "slug": "den", "image": "...", "status": "active" },
+    { "id": "CAT05", "name": "Kệ sách", "slug": "ke-sach", "image": "...", "status": "active" }
+  ],
+  "users": [
+    {
+      "id": "USR001",
+      "fullname": "Nguyễn Văn Admin",
+      "email": "admin@luxspace.com",
+      "password": "admin123password",
+      "role": "admin",
+      "avatar": "https://i.pravatar.cc/150?img=12",
+      "status": "active"
+    }
+  ],
+  "orders": [],
+  "cart": []
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh Toán - LuxSpace</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">LUX<span>SPACE</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="products.html">Sản phẩm</a></li>
+                <li><a href="cart.html">Giỏ hàng</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container checkout-page">
+        <form id="checkout-form" class="checkout-wrapper">
+            
+            <div class="checkout-left">
+                <h3>Thông tin giao hàng</h3>
+                <div class="form-group">
+                    <input type="text" placeholder="Họ và tên" required>
+                </div>
+                <div class="form-row">
+                    <input type="email" placeholder="Email" required>
+                    <input type="tel" placeholder="Số điện thoại" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Địa chỉ chi tiết (Số nhà, tên đường...)" required>
+                </div>
+                <div class="form-row">
+                    <select required>
+                        <option value="">Chọn Tỉnh/Thành</option>
+                        <option value="hanoi">Hà Nội</option>
+                        <option value="hcm">TP. Hồ Chí Minh</option>
+                    </select>
+                    <input type="text" placeholder="Ghi chú đơn hàng (tùy chọn)">
+                </div>
+
+                <h3 style="margin-top: 30px;">Phương thức thanh toán</h3>
+                <div class="payment-methods">
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="cod" checked>
+                        <span class="custom-radio"></span>
+                        <i class="fas fa-truck"></i> Thanh toán khi giao hàng (COD)
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="bank">
+                        <span class="custom-radio"></span>
+                        <i class="fas fa-university"></i> Chuyển khoản ngân hàng
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="momo">
+                        <span class="custom-radio"></span>
+                        <i class="fas fa-wallet"></i> Ví điện tử MoMo / ZaloPay
+                    </label>
+                </div>
+            </div>
+
+            <div class="checkout-right">
+                <div class="order-review">
+                    <h3>Đơn hàng của bạn</h3>
+                    <div class="review-items">
+                        <div class="review-item">
+                            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=50&q=80" alt="">
+                            <div class="item-details">
+                                <p>Sofa Nhung Xanh Navy (x1)</p>
+                                <span>12.500.000đ</span>
+                            </div>
+                        </div>
+                        <div class="review-item">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=50&q=80" alt="">
+                            <div class="item-details">
+                                <p>Ghế Gỗ Scandi (x1)</p>
+                                <span>2.200.000đ</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-details">
+                        <div class="line"><span>Tạm tính</span><span>14.700.000đ</span></div>
+                        <div class="line"><span>Phí vận chuyển</span><span>Miễn phí</span></div>
+                        <div class="line total"><span>Tổng cộng</span><span>14.700.000đ</span></div>
+                    </div>
+
+                    <button type="submit" class="btn-order">Đặt hàng ngay</button>
+                    <p class="security-text"><i class="fas fa-lock"></i> Thanh toán an toàn và bảo mật</p>
+                </div>
+            </div>
+        </form>
+    </section>
+
+    <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-col about">
+            <div class="logo">LUX<span>SPACE</span></div>
+            <p>Nâng tầm không gian sống với những thiết kế nội thất tối giản, sang trọng và hiện đại. Chúng tôi cam kết mang lại chất lượng và đẳng cấp cho ngôi nhà của bạn.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col links">
+            <h3>Liên Kết Nhanh</h3>
+            <ul>
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="products.html">Sản phẩm</a></li>
+                <li><a href="#">Bộ sưu tập</a></li>
+                <li><a href="#">Chính sách bảo hành</a></li>
+                <li><a href="#">Vận chuyển & Giao hàng</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col contact">
+            <h3>Thông Tin Liên Hệ</h3>
+            <ul>
+                <li><i class="fas fa-map-marker-alt"></i> 123 Đường ABC, Quận 1, TP. Hồ Chí Minh</li>
+                <li><i class="fas fa-phone-alt"></i> Hotline: 0123 456 789</li>
+                <li><i class="fas fa-envelope"></i> Email: info@luxspace.com</li>
+                <li><i class="fas fa-clock"></i> Giờ làm việc: 8:00 - 21:00</li>
+            </ul>
+        </div>
+
+        <div class="footer-col newsletter">
+            <h3>Đăng Ký Nhận Tin</h3>
+            <p>Nhận ngay thông tin khuyến mãi và bộ sưu tập mới nhất.</p>
+            <form class="subscribe-form">
+                <input type="email" placeholder="Email của bạn..." required>
+                <button type="submit"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Web bán nội thất - Thiết kế bởi Bạch Công Tuấn Anh. All rights reserved.</p>
+    </div>
+</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm - LuxSpace</title>
+    <link rel="stylesheet" href="public/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">LUX<span>SPACE</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="products.html" class="active">Sản phẩm</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+                <li><a href="auth.html"><i class="fas fa-user"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="products-container">
+        <aside class="filter-sidebar">
+            <div class="filter-group">
+                <h3>Danh mục</h3>
+                <ul>
+                    <li><label><input type="checkbox" checked> Tất cả</label></li>
+                    <li><label><input type="checkbox"> Sofa</label></li>
+                    <li><label><input type="checkbox"> Bàn ăn</label></li>
+                    <li><label><input type="checkbox"> Ghế làm việc</label></li>
+                    <li><label><input type="checkbox"> Đèn trang trí</label></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h3>Khoảng giá</h3>
+                <ul>
+                    <li><label><input type="radio" name="price"> Dưới 5tr</label></li>
+                    <li><label><input type="radio" name="price"> 5tr - 15tr</label></li>
+                    <li><label><input type="radio" name="price"> Trên 15tr</label></li>
+                </ul>
+            </div>
+            
+            <button class="btn-filter">Áp dụng</button>
+        </aside>
+
+        <main class="products-main">
+            <div class="products-topbar">
+                <p>Hiển thị 1-12 của 36 sản phẩm</p>
+                <select class="sort-select">
+                    <option>Mới nhất</option>
+                    <option>Giá thấp đến cao</option>
+                    <option>Giá cao đến thấp</option>
+                </select>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=500&q=80" alt="Sofa">
+                        <div class="product-badge">New</div>
+                        <div class="product-overlay">
+                            <button onclick="location.href='detail.html'">Xem chi tiết</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Sofa Velvet Navy</h4>
+                        <p class="category">Sofa</p>
+                        <p class="price">12.000.000đ</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=500&q=80" alt="Ghế">
+                        <div class="product-overlay">
+                            <button onclick="location.href='detail.html'">Xem chi tiết</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Ghế Scandi Wood</h4>
+                        <p class="category">Ghế</p>
+                        <p class="price">2.500.000đ</p>
+                    </div>
+                </div>
+                
+                </div>
+
+            <div class="pagination">
+                <span class="active">1</span>
+                <span>2</span>
+                <span>3</span>
+                <span><i class="fas fa-chevron-right"></i></span>
+            </div>
+        </main>
+    </section>
+
+    <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-col about">
+            <div class="logo">LUX<span>SPACE</span></div>
+            <p>Nâng tầm không gian sống với những thiết kế nội thất tối giản, sang trọng và hiện đại. Chúng tôi cam kết mang lại chất lượng và đẳng cấp cho ngôi nhà của bạn.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col links">
+            <h3>Liên Kết Nhanh</h3>
+            <ul>
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="products.html">Sản phẩm</a></li>
+                <li><a href="#">Bộ sưu tập</a></li>
+                <li><a href="#">Chính sách bảo hành</a></li>
+                <li><a href="#">Vận chuyển & Giao hàng</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col contact">
+            <h3>Thông Tin Liên Hệ</h3>
+            <ul>
+                <li><i class="fas fa-map-marker-alt"></i> 123 Đường ABC, Quận 1, TP. Hồ Chí Minh</li>
+                <li><i class="fas fa-phone-alt"></i> Hotline: 0123 456 789</li>
+                <li><i class="fas fa-envelope"></i> Email: info@luxspace.com</li>
+                <li><i class="fas fa-clock"></i> Giờ làm việc: 8:00 - 21:00</li>
+            </ul>
+        </div>
+
+        <div class="footer-col newsletter">
+            <h3>Đăng Ký Nhận Tin</h3>
+            <p>Nhận ngay thông tin khuyến mãi và bộ sưu tập mới nhất.</p>
+            <form class="subscribe-form">
+                <input type="email" placeholder="Email của bạn..." required>
+                <button type="submit"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Web bán nội thất - Thiết kế bởi Bạch Công Tuấn Anh. All rights reserved.</p>
+    </div>
+</footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
